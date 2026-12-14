@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "PlaceWiseApp",
+            "request": "launch",
+            "mainClass": "com.placewise.PlaceWiseApp",
+            "projectName": "com.placewise-placewise"
+        },
+        {
+            "type": "java",
+            "name": "Run PlaceWise Application",
+            "request": "launch",
+            "mainClass": "com.placewise.PlaceWiseApp",
+            "projectName": "placewise"
+        },
+        {
+            "type": "java",
+            "name": "Run All Tests",
+            "request": "launch",
+            "mainClass": "org.junit.platform.console.ConsoleLauncher",
+            "projectName": "placewise",
+            "args": "--scan-classpath"
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+com\placewise\SampleResumeGenerator.class
+com\placewise\ServiceValidationAndReportingTest.class
+com\placewise\SessionManagerTest.class
+com\placewise\ResumeTextNormalizerTest.class
+com\placewise\ATSScoringEngineTest.class
+com\placewise\EligibilityCheckerTest.class
+com\placewise\PasswordHasherTest.class
+com\placewise\SecurityAndAuthorizationTest.class
